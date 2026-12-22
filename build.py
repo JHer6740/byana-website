@@ -56,13 +56,23 @@ def main():
         (SITE / f"assets/{name}.svg").write_text(
             Template(svg).substitute(view=view, logo=logo), encoding="utf8"
         )
+    contacts = Template((ROOT / "contact-links.html").read_text(encoding="utf8")).substitute(
+        email=EMAIL, instagram=INSTAGRAM, tiktok=TIKTOK
+    )
+    wordmark = '<img src="assets/byana.svg" width="1600" height="900" alt="BYANA — Ubuguma iriri misii">'
+    join = (ROOT / "membership-summary.html").read_text(encoding="utf8")
     for slug, page in pages.items():
+        contact = slug == "contact"
+        sections = "\n      ".join(map(section, page["sections"]))
         html = template.substitute(
+            feature=contacts if contact else wordmark,
+            footer_links="" if contact else contacts,
+            topics=f'<div class="wrap topics">{sections}</div>' if sections else "",
             gallery=(ROOT / "gallery.html").read_text(encoding="utf8") if slug == "index" else "",
-            base=BASE, canonical=urls[slug], instagram=INSTAGRAM, tiktok=TIKTOK,
+            base=BASE, canonical=urls[slug],
             page_title=escape(page["page_title"]), description=escape(page["description"]),
             schema=json.dumps({
-                "@context": "https://schema.org", "@type": "WebPage",
+                "@context": "https://schema.org", "@type": "ContactPage" if contact else "WebPage",
                 "url": urls[slug], "name": page["page_title"], "inLanguage": "en-AU",
                 "description": page["description"], "publisher": organisation,
             }).replace("<", "\u003c"),
@@ -73,9 +83,7 @@ def main():
                 "New South Wales, Australia", "<strong>New South Wales, Australia</strong>"
             ),
             navigation=navigation(pages, slug),
-            sections="\n      ".join(map(section, page["sections"])),
-            aside=Template((ROOT / "membership-summary.html").read_text(encoding="utf-8-sig")).substitute(email=EMAIL)
-            if slug in ("index", "membership") else "",
+            aside=join if slug in ("index", "membership") else "",
         )
         (SITE / f"{slug}.html").write_text(html, encoding="utf-8-sig")
 

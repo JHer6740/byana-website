@@ -1,4 +1,4 @@
-﻿{
+{
   "index": {
     "label": "Home",
     "title": "A home for Bafuliiru youth",
@@ -63,7 +63,7 @@
       {
         "title": "Culture in NSW",
         "text": "At BYANA, young people celebrate family milestones and support one another through loss. If you're reconnecting with your heritage or learning your first words in Kifuliru, you're welcome to get involved.",
-        "resource": "membership.html",
+        "resource": "contact.html",
         "link": "Get in touch with BYANA"
       }
     ],
@@ -115,7 +115,7 @@
   "membership": {
     "label": "Membership",
     "title": "Join BYANA",
-    "intro": "Interested in joining BYANA? Email us to introduce yourself and ask any questions. We can walk you through the next steps.",
+    "intro": "Interested in joining BYANA? Choose how to get in touch and introduce yourself. We can walk you through the next steps.",
     "sections": [
       {
         "title": "Who can join",
@@ -132,5 +132,13 @@
     ],
     "page_title": "Join BYANA | Bafuliiru youth membership in NSW",
     "description": "Interested in joining BYANA in New South Wales? Check age requirements, learn about voting and general meetings, and email the association."
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Contact BYANA",
+    "intro": "Want to join or ask a question? Email us or visit our social profiles. To get started, tell us your name and that you are interested in joining BYANA.",
+    "page_title": "Contact BYANA | Email, Instagram and TikTok",
+    "description": "Choose how to contact the Bafuliiru Youth Association in New South Wales about membership and community activities.",
+    "sections": []
   }
 }
