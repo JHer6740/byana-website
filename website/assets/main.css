@@ -68,3 +68,15 @@ body:has(dialog[open]) { overflow: hidden; }
 }
 .social { display: flex; flex-wrap: wrap; gap: 12px 24px; }
 @media (max-width: 62rem) { footer .wrap { flex-direction: column; align-items: flex-start; } }
+.expand { margin: 20px auto 0; color: #005785; text-decoration: underline; text-underline-offset: 4px; }
+.expand:not([hidden]) { display: block; }
+@media (min-width: 62.01rem) {
+  .photos { grid-template-columns: repeat(6, 1fr); }
+  .photos a { grid-column: span 2; }
+  .photos a:nth-child(n+10) { grid-column: span 3; }
+  .photos a:first-child { grid-column: span 4; grid-row: span 2; }
+  .photos a:first-child img { height: 100%; }
+}
+
+
+

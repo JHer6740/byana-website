@@ -28,3 +28,18 @@ viewer.addEventListener('keydown', event => {
   if (event.key === 'ArrowLeft') displayPhoto(position - 1);
   if (event.key === 'ArrowRight') displayPhoto(position + 1);
 });
+
+const expand = document.querySelector('#gallery .expand');
+const previewCount = 9;
+if (photos.length > previewCount) {
+  const extra = photos.slice(previewCount);
+  extra.forEach(photo => { photo.hidden = true; });
+  expand.hidden = false;
+  expand.textContent = 'Show all ' + photos.length + ' photos';
+  expand.onclick = () => {
+    extra.forEach(photo => { photo.hidden = false; });
+    expand.hidden = true;
+    extra[0].focus({ preventScroll: true });
+  };
+}
+
