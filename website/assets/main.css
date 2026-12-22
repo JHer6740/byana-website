@@ -51,3 +51,18 @@ footer .wrap { padding-block: 32px; gap: 16px; font-size: 1rem; }
   aside { gap: 12px; }
 }
 .intro strong { color: var(--blue); font-weight: 600; }
+
+#gallery { border-top: 1px solid #d6d6d1; padding-block: 36px var(--space); }
+.photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 24px; }
+.photos img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; object-position: center 35%; cursor: zoom-in; }
+#gallery dialog { background: black; color: white; padding: 0; border: 0; width: min(94vw, 1120px); }
+#gallery dialog::backdrop { background: rgb(0 0 0 / 90%); }
+#gallery dialog img { display: block; width: 100%; height: min(76dvh, 760px); object-fit: contain; }
+.controls { display: flex; align-items: center; justify-content: space-around; padding: 8px 0; font-size: 1rem; }
+.controls button { cursor: pointer; }
+.controls button:hover { color: var(--blue); }
+body:has(dialog[open]) { overflow: hidden; }
+@media (max-width: 48rem) {
+  .photos { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  .photos a:first-child { grid-column: 1 / -1; }
+}

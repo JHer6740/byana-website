@@ -1,4 +1,4 @@
-﻿"""Build the static site from pages.json and the shared HTML template."""
+"""Build the static site from pages.json and the shared HTML template."""
 import json
 from datetime import date
 from base64 import b64encode
@@ -40,6 +40,7 @@ def main():
     )
     for slug, page in pages.items():
         html = template.substitute(
+            gallery=(ROOT / "gallery.html").read_text(encoding="utf8") if slug == "index" else "",
             label=escape(page["label"]),
             title=escape(page["title"]),
             year=date.today().year,
