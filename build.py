@@ -32,12 +32,12 @@ def section(item):
 def main():
     pages = json.loads((ROOT / "pages.json").read_text(encoding="utf-8-sig"))
     template = Template((ROOT / "page.html").read_text(encoding="utf-8-sig"))
-    # Keep the leopard aligned with the original 1600 x 900 wordmark.
     logo = b64encode((SITE / "assets/byana.jpeg").read_bytes()).decode()
-    (SITE / "assets/leopard.svg").write_text(
-        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="687 104 135 169">'
-        f'<image width="1600" height="900" href="data:image/jpeg;base64,{logo}"/></svg>'
-    )
+    for name, view in [("byana", "0 0 1600 900"), ("leopard", "687 104 135 169")]:
+        svg = (ROOT / "logo.svg.tpl").read_text(encoding="utf-8-sig")
+        (SITE / f"assets/{name}.svg").write_text(
+            Template(svg).substitute(view=view, logo=logo), encoding="utf8"
+        )
     for slug, page in pages.items():
         html = template.substitute(
             gallery=(ROOT / "gallery.html").read_text(encoding="utf8") if slug == "index" else "",
