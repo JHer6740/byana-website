@@ -1,5 +1,5 @@
-﻿const button = document.querySelector('button[aria-controls="links"]');
-const narrow = matchMedia('(max-width: 48rem)');
+const button = document.querySelector('button[aria-controls="links"]');
+const narrow = matchMedia('(max-width: 62rem)');
 
 function showMenu(open) {
   button.hidden = !narrow.matches;

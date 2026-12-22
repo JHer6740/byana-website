@@ -1,13 +1,13 @@
-{
+﻿{
   "index": {
     "label": "Home",
     "title": "A home for Bafuliiru youth",
     "intro": "The Bafuliiru Youth Association in New South Wales, Australia (BYANA) brings young people together to share Bafuliiru traditions, celebrate family milestones and support each other through loss and hardship.",
     "sections": [
       {
-        "title": "Culture & identity",
-        "text": "We share Bafuliiru traditions and help young people stay connected to their heritage.",
-        "page": "about"
+        "title": "Bafuliiru culture",
+        "text": "Explore the Kifuliru language and find ways to share family stories across generations in NSW.",
+        "page": "culture"
       },
       {
         "title": "Member support",
@@ -19,7 +19,9 @@
         "text": "Young people vote on changes to our rules and elect the committee that represents them.",
         "page": "leadership"
       }
-    ]
+    ],
+    "page_title": "BYANA | Bafuliiru Youth Association in New South Wales, Australia",
+    "description": "Meet Bafuliiru youth in NSW, explore Kifuliru language and culture, and see how BYANA members support one another in Australia."
   },
   "about": {
     "label": "About",
@@ -28,7 +30,8 @@
     "sections": [
       {
         "title": "Living heritage",
-        "text": "We keep our culture alive by sharing traditions with one another and celebrating important occasions together."
+        "text": "We keep our culture alive by sharing traditions with one another and celebrating important occasions together.",
+        "page": "culture"
       },
       {
         "title": "Life in Australia",
@@ -38,7 +41,34 @@
         "title": "Respect across cultures",
         "text": "We welcome different backgrounds, encourage open conversation across cultures and stand up for human rights."
       }
-    ]
+    ],
+    "page_title": "About BYANA | Bafuliiru youth in NSW",
+    "description": "Learn how BYANA connects young Bafuliiru people in New South Wales through cultural traditions, community participation and mutual support."
+  },
+  "culture": {
+    "label": "Culture",
+    "title": "Kifuliru language and Bafuliiru culture",
+    "intro": "Bafuliiru families in New South Wales carry stories from South Kivu into everyday life in Australia. A greeting, a family recipe or a song can be a starting point for learning Kifuliru together.",
+    "sections": [
+      {
+        "title": "What is Kifuliru?",
+        "text": "Kifuliru, also written Kifuliiru, is the language of the Bafuliiru people. It belongs to the Bantu family of languages and is spoken in South Kivu in the eastern Democratic Republic of the Congo.",
+        "resource": "https://www.omniglot.com/writing/fuliiru.htm",
+        "link": "Explore the Fuliiru alphabet"
+      },
+      {
+        "title": "A story from home",
+        "text": "Ask a relative about a celebration they remember. Where did it take place? Who prepared the food? Ask them to name a favourite dish in Kifuliru and teach you how to say it. Write the name beside the family recipe."
+      },
+      {
+        "title": "Culture in NSW",
+        "text": "At BYANA, young people celebrate family milestones and support one another through loss. If you're reconnecting with your heritage or learning your first words in Kifuliru, you're welcome to get involved.",
+        "resource": "membership.html",
+        "link": "Get in touch with BYANA"
+      }
+    ],
+    "page_title": "Kifuliru language and Bafuliiru culture in NSW | BYANA",
+    "description": "Learn where Kifuliru (Kifuliiru) is spoken, explore the alphabet and find ways to share Bafuliiru culture with family in NSW, Australia."
   },
   "services": {
     "label": "Support",
@@ -57,7 +87,9 @@
         "title": "Financial hardship",
         "text": "If contributions become difficult, write confidentially to the President and Treasurer to request a payment arrangement or temporary exemption."
       }
-    ]
+    ],
+    "page_title": "Member support | BYANA",
+    "description": "Find out how BYANA members in New South Wales can ask for practical assistance, bereavement support or help during financial hardship."
   },
   "leadership": {
     "label": "Leadership",
@@ -76,7 +108,9 @@
         "title": "Treasurer",
         "text": "The Treasurer shares responsibility for the bank account with the President and Secretary and reviews hardship requests with the President."
       }
-    ]
+    ],
+    "page_title": "Youth leadership and elections | BYANA",
+    "description": "Learn what BYANA's elected committee does and how young members take part in leading the Bafuliiru community in NSW."
   },
   "membership": {
     "label": "Membership",
@@ -95,6 +129,8 @@
         "title": "General Meetings",
         "text": "We meet every two months with a week’s notice by email or message. Missing three consecutive meetings without a reasonable written explanation can affect your vote."
       }
-    ]
+    ],
+    "page_title": "Join BYANA | Bafuliiru youth membership in NSW",
+    "description": "Interested in joining BYANA in New South Wales? Check age requirements, learn about voting and general meetings, and email the association."
   }
 }

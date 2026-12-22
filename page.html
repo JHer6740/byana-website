@@ -3,7 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>$label | BYANA</title>
+  <title>$page_title</title>
+  <meta name="description" content="$description">
+  <link rel="canonical" href="$canonical">
+  <meta property="og:site_name" content="BYANA">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_AU">
+  <meta property="og:title" content="$page_title">
+  <meta property="og:description" content="$description">
+  <meta property="og:url" content="$canonical">
+  <meta property="og:image" content="${base}assets/byana.jpeg">
+  <meta property="og:image:alt" content="BYANA logo">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">$schema</script>
   <link rel="icon" href="assets/leopard.svg">
   <link rel="stylesheet" href="assets/main.css">
   <script defer src="assets/menu.js"></script>
@@ -41,6 +53,10 @@
   <footer>
     <div class="wrap">
       <span>&copy; $year BYANA. All rights reserved.</span>
+      <div class="social">
+        <a href="$instagram" rel="me">Instagram @byana_nsw</a>
+        <a href="$tiktok" rel="me">TikTok BYANA-NSW</a>
+      </div>
       <a href="mailto:$email">$email</a>
 
     </div>
