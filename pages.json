@@ -1,0 +1,100 @@
+{
+  "index": {
+    "label": "Home",
+    "title": "A home for Bafuliiru youth",
+    "intro": "The Bafuliiru Youth Association in New South Wales, Australia (BYANA) brings young people together to share Bafuliiru traditions, celebrate family milestones and support each other through loss and hardship.",
+    "sections": [
+      {
+        "title": "Culture & identity",
+        "text": "We share Bafuliiru traditions and help young people stay connected to their heritage.",
+        "page": "about"
+      },
+      {
+        "title": "Member support",
+        "text": "Learn how to ask for practical help when you or your family need support.",
+        "page": "services"
+      },
+      {
+        "title": "Youth leadership",
+        "text": "Young people vote on changes to our rules and elect the committee that represents them.",
+        "page": "leadership"
+      }
+    ]
+  },
+  "about": {
+    "label": "About",
+    "title": "About BYANA",
+    "intro": "We bring Bafuliiru youth together across New South Wales. If you’ve lost touch with the community, there’s a place for you here.",
+    "sections": [
+      {
+        "title": "Living heritage",
+        "text": "We keep our culture alive by sharing traditions with one another and celebrating important occasions together."
+      },
+      {
+        "title": "Life in Australia",
+        "text": "We help young people learn about Australian laws and regulations and understand their rights and responsibilities."
+      },
+      {
+        "title": "Respect across cultures",
+        "text": "We welcome different backgrounds, encourage open conversation across cultures and stand up for human rights."
+      }
+    ]
+  },
+  "services": {
+    "label": "Support",
+    "title": "Member support",
+    "intro": "Speak with a Leadership Committee member about what you or your family need.",
+    "sections": [
+      {
+        "title": "Practical help",
+        "text": "Members can offer their time, guidance and practical assistance. The association can also coordinate financial contributions where appropriate."
+      },
+      {
+        "title": "Loss and wellbeing",
+        "text": "We visit bereaved families to offer condolences. Members facing mental health difficulties can approach the committee for support and guidance."
+      },
+      {
+        "title": "Financial hardship",
+        "text": "If contributions become difficult, write confidentially to the President and Treasurer to request a payment arrangement or temporary exemption."
+      }
+    ]
+  },
+  "leadership": {
+    "label": "Leadership",
+    "title": "Youth leadership",
+    "intro": "Members elect the President, Vice-President and Leadership Committee for one-year terms. Leaders must be current members aged 18 to 40 and up to date with contributions.",
+    "sections": [
+      {
+        "title": "President",
+        "text": "The President works with the committee to manage the association’s funds and keeps members informed at General Meetings."
+      },
+      {
+        "title": "Secretary",
+        "text": "The Secretary keeps meeting minutes, maintains the membership register and updates the constitution when rules change."
+      },
+      {
+        "title": "Treasurer",
+        "text": "The Treasurer shares responsibility for the bank account with the President and Secretary and reviews hardship requests with the President."
+      }
+    ]
+  },
+  "membership": {
+    "label": "Membership",
+    "title": "Join BYANA",
+    "intro": "Interested in joining BYANA? Email us to introduce yourself and ask any questions. We can walk you through the next steps.",
+    "sections": [
+      {
+        "title": "Who can join",
+        "text": "We welcome people aged 16 to 40 who share our goals and agree to follow the BYANA constitution."
+      },
+      {
+        "title": "Your voice",
+        "text": "Junior members aged 16 to 17 and senior members aged 18 to 40 can vote. Senior members can also stand for election."
+      },
+      {
+        "title": "General Meetings",
+        "text": "We meet every two months with a week’s notice by email or message. Missing three consecutive meetings without a reasonable written explanation can affect your vote."
+      }
+    ]
+  }
+}

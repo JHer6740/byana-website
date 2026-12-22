@@ -1,0 +1,11 @@
+# Private source materials and local previews
+*.docx
+*.csv
+/WhatsApp Image*.jpeg
+/New folder/
+/preview-mark.png
+/review.png
+__pycache__/
+.venv/
+.env
+.env.*

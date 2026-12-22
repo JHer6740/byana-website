@@ -1,0 +1,62 @@
+﻿"""Build the static site from pages.json and the shared HTML template."""
+import json
+from datetime import date
+from base64 import b64encode
+from html import escape
+from pathlib import Path
+from string import Template
+
+ROOT = Path(__file__).resolve().parent
+EMAIL = "nswbyana@gmail.com"
+SITE = ROOT / "website"
+
+
+def navigation(pages, current):
+    links = []
+    for slug, page in pages.items():
+        active = ' aria-current="page"' if slug == current else ''
+        links.append(f'<a href="{slug}.html"{active}>{escape(page["label"])}</a>')
+    return "\n        ".join(links)
+
+
+def section(item):
+    title = escape(item["title"])
+    if "page" in item:
+        title = f'<a href="{item["page"]}.html">{title}</a>'
+    return f"""<section>
+        <h2>{title}</h2>
+        <p>{escape(item["text"])}</p>
+      </section>"""
+
+
+def main():
+    pages = json.loads((ROOT / "pages.json").read_text(encoding="utf-8-sig"))
+    template = Template((ROOT / "page.html").read_text(encoding="utf-8-sig"))
+    # Keep the leopard aligned with the original 1600 x 900 wordmark.
+    logo = b64encode((SITE / "assets/byana.jpeg").read_bytes()).decode()
+    (SITE / "assets/leopard.svg").write_text(
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="687 104 135 169">'
+        f'<image width="1600" height="900" href="data:image/jpeg;base64,{logo}"/></svg>'
+    )
+    for slug, page in pages.items():
+        html = template.substitute(
+            label=escape(page["label"]),
+            title=escape(page["title"]),
+            year=date.today().year,
+            email=EMAIL,
+            intro=escape(page["intro"]).replace(
+                "New South Wales, Australia", "<strong>New South Wales, Australia</strong>"
+            ),
+            navigation=navigation(pages, slug),
+            sections="\n      ".join(map(section, page["sections"])),
+            aside=Template((ROOT / "membership-summary.html").read_text(encoding="utf-8-sig")).substitute(email=EMAIL)
+            if slug in ("index", "membership") else "",
+        )
+        (SITE / f"{slug}.html").write_text(html, encoding="utf-8-sig")
+
+
+if __name__ == "__main__":
+    main()
+
+
+
